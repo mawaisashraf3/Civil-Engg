@@ -1,0 +1,18 @@
+model:
+  name: rmldnet
+  backbone: swin_b
+  pretrained: true
+data:
+  name: foggylane
+  root: data/foggylane
+  fog: 0.0
+  manifests:
+    train: data/foggylane/splits/train.jsonl
+    val: data/foggylane/splits/val.jsonl
+    test: data/foggylane/splits/test.jsonl
+training:
+  epochs: 100
+  batch_size: 8
+  seed: 42
+  output: runs/foggylane
+  phase: joint

@@ -1,0 +1,6 @@
+include Dockerfile
+include requirements.txt
+include .dockerignore
+recursive-include configs *.yaml
+recursive-include docs *.md
+recursive-include .streamlit *.toml

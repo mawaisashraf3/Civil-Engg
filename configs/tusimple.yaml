@@ -1,0 +1,16 @@
+model:
+  name: rmldnet
+  backbone: swin_b
+  pretrained: true
+data:
+  name: tusimple
+  root: data/tusimple
+  manifests:
+    train: data/tusimple/splits/train.jsonl
+    val: data/tusimple/splits/val.jsonl
+    test: data/tusimple/splits/test.jsonl
+training:
+  epochs: 100
+  batch_size: 8
+  seed: 42
+  output: runs/tusimple

@@ -1,0 +1,16 @@
+model:
+  name: rmldnet
+  backbone: swin_b
+  pretrained: true
+data:
+  name: culane
+  root: data/culane
+  manifests:
+    train: data/culane/list/train_gt.txt
+    val: data/culane/list/val_gt.txt
+    test: data/culane/list/test.txt
+training:
+  epochs: 50
+  batch_size: 8
+  seed: 42
+  output: runs/culane

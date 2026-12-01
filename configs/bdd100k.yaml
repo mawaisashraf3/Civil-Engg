@@ -1,0 +1,16 @@
+model:
+  name: rmldnet
+  backbone: swin_b
+  pretrained: true
+data:
+  name: bdd100k
+  root: data/bdd100k
+  manifests:
+    train: data/bdd100k/splits/train.json
+    val: data/bdd100k/splits/val.json
+    test: data/bdd100k/splits/test.json
+training:
+  epochs: 50
+  batch_size: 8
+  seed: 42
+  output: runs/bdd100k
