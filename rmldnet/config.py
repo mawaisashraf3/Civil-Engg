@@ -56,6 +56,7 @@ class TrainingConfig:
     warmup_epochs: int = 2
     amp: bool = True
     deterministic: bool = True
+    gradient_checkpointing: bool = False
     output: str = "runs/rmldnet"
     phase: str = "joint"
     detection_weight: float = 1.0

@@ -2,6 +2,8 @@
 
 import argparse
 import json
+import os
+from importlib.util import find_spec
 from pathlib import Path
 
 import cv2
@@ -13,6 +15,7 @@ from .datasets.convert import convert
 from .datasets.integrity import check_splits, group_split
 from .datasets.preprocessing import read_rgb
 from .datasets.records import write_records
+from .demo import prepare_demo
 from .evaluation.benchmark import benchmark
 from .evaluation.experiments import ablation_plan, domain_test, reproducible_grid
 from .evaluation.external import score_external
@@ -20,6 +23,7 @@ from .evaluation.manuscript import audit_docx
 from .evaluation.official import export
 from .evaluation.runner import evaluate, tracking_comparison
 from .evaluation.simulation import evaluate_simulation
+from .evaluation.tusimple_score import score_tusimple
 from .fixtures import make_fixture
 from .inference.media import overlay, process_images, process_video
 from .inference.predictor import Predictor
@@ -50,6 +54,10 @@ def parser():
     )
     child.add_argument("directory", type=Path)
     child.add_argument("--frames", type=int, default=4)
+    child = command("demo", "Prepare a synthetic checkpoint and optionally open the workbench")
+    child.add_argument("directory", nargs="?", type=Path, default=Path("runs/workbench-demo"))
+    child.add_argument("--launch", action="store_true", help="Start the local Streamlit workbench")
+    child.add_argument("--port", type=int, default=8501, help="Local workbench port")
     child = command("audit-manuscript", "Check DOCX table calculations", report=True)
     child.add_argument("document", type=Path)
     child = command(
@@ -104,6 +112,9 @@ def parser():
     )
     child.add_argument("output")
     child.add_argument("--split", default="test", choices=("val", "test"))
+    child = command("score-tusimple", "Score native TuSimple predictions", report=True)
+    child.add_argument("--predictions", required=True, type=Path)
+    child.add_argument("--labels", required=True, type=Path)
     child = command(
         "domain-test", "Evaluate unchanged weights on a disjoint target dataset", True, True, True
     )
@@ -192,6 +203,14 @@ def run(args):
     config = load_config(args.config) if hasattr(args, "config") else None
     if name == "fixture":
         return {"config": str(make_fixture(args.directory, args.frames))}
+    if name == "demo":
+        if args.launch and not 1 <= args.port <= 65535:
+            raise ValueError("Workbench port must be between 1 and 65535")
+        if args.launch and find_spec("streamlit") is None:
+            raise ValueError(
+                "Install the app extra from the checkout or wheel before using --launch"
+            )
+        return prepare_demo(args.directory, args.device)
     if name == "audit-manuscript":
         return audit_docx(args.document)
     if name == "audit-data":
@@ -238,6 +257,8 @@ def run(args):
     if name == "export-official":
         export(args.checkpoint, config.data, args.split, args.output, args.device)
         return {"output": args.output}
+    if name == "score-tusimple":
+        return score_tusimple(args.predictions, args.labels)
     if name == "domain-test":
         return domain_test(
             args.checkpoint, config.data, load_config(args.target_config).data, args.device
@@ -312,7 +333,13 @@ def main(argv=None):
     if report:
         report.parent.mkdir(parents=True, exist_ok=True)
         report.write_text(content + "\n", encoding="utf8")
-    print(content)
+    print(content, flush=True)
+    if args.command == "demo" and args.launch:
+        from .app.launch import main as launch_app
+
+        os.environ["RMLDNET_CHECKPOINT"] = result["checkpoint"]
+        os.environ["RMLDNET_DEMO_IMAGE"] = result["sample"]
+        launch_app(["--server.address=127.0.0.1", f"--server.port={args.port}"])
     if isinstance(result, dict) and result.get("errors"):
         command.exit(1)
 

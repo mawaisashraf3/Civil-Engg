@@ -12,10 +12,14 @@ from rmldnet.app.visualization import decode_upload, image_view
 from rmldnet.inference.media import overlay, process_video
 
 
-def images(predictor):
+def images(predictor, demo_image=None):
     upload = st.file_uploader("Road image", type=["png", "jpg", "jpeg", "webp", "bmp"])
     if upload is not None:
         image = decode_upload(upload.getvalue())
+        image_view(image, predictor.predict(image))
+    elif demo_image:
+        st.caption("Synthetic demo image")
+        image = decode_upload(Path(demo_image).read_bytes())
         image_view(image, predictor.predict(image))
 
 

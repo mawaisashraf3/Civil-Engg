@@ -20,16 +20,13 @@ python -m pytest -q
 
 The CPU command installs the verified Torch and torchvision pair. Choose the matched CUDA distribution for your driver and omit the CPU step when configuring a GPU environment. [PyTorch installation selector](https://pytorch.org/get-started/locally/).
 
-Generate a small artificial road corpus and train the compact model to exercise the workflow.
+Create the synthetic demo and start the workbench with its checkpoint and sample image selected.
 
 ```console
-rmldnet fixture runs/demo
-rmldnet --device cpu --threads 2 train --config runs/demo/fixture.yaml
-rmldnet --device cpu --threads 2 evaluate --config runs/demo/fixture.yaml --checkpoint runs/demo/run/best.pt
-rmldnet-app --server.address=127.0.0.1
+rmldnet --device cpu --threads 2 demo --launch
 ```
 
-In the app, enter `runs/demo/run/best.pt` under **Checkpoint path**. Try `runs/demo/test/000.png` in the Image workspace. For real lane detection, select weights trained on the road domain of interest. The generated fixture is evidence for installation and software behavior only.
+Open the workbench at the address shown in the terminal. Omit `--launch` to prepare the files only. Use `--port 8502` if port 8501 is occupied. The demo writes its configuration, checkpoint, and evaluation report under `runs/workbench-demo`. For real lane detection, select weights trained on the road domain of interest. [Local workbench](http://127.0.0.1:8501)
 
 ## Research and deployment
 
@@ -40,5 +37,7 @@ In the app, enter `runs/demo/run/best.pt` under **Checkpoint path**. Try `runs/d
 | Train, recover, tune, compare, benchmark and deploy | [Workflows](docs/workflows.md) |
 | Inspect study claims, code and evidence | [Scientific verification](docs/scientific-verification.md) |
 | Inspect real and synthetic validation artifacts | [Results](docs/results.md) |
+| Reproduce the real-image Swin-B pilot | [Swin-B pilot](docs/reproduce-swin-b-pilot.md) |
+| Download packages, verify distributions, and publish changes | [GitHub delivery](docs/github-delivery.md) |
 
 The repository contains the new implementation and its test infrastructure. The original study checkpoints, licensed datasets, and original predictions are required to reproduce the manuscript's empirical tables.

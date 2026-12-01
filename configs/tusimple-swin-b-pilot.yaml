@@ -1,0 +1,29 @@
+model:
+  name: rmldnet
+  backbone: swin_b
+  width: 96
+  pretrained: false
+data:
+  name: tusimple
+  root: data/tusimple-pilot
+  manifests:
+    train: data/tusimple-pilot/train.jsonl
+    val: data/tusimple-pilot/val.jsonl
+    test: data/tusimple-pilot/test.jsonl
+  height: 320
+  width: 800
+  line_width: 8
+  flip: 0.5
+  color: 0.15
+  blur: 0.05
+  fog: 0.10
+training:
+  epochs: 1
+  batch_size: 1
+  workers: 0
+  seed: 42
+  lr: 0.0001
+  gradient_checkpointing: true
+  output: runs/tusimple-swin-b-pilot
+inference:
+  threshold: 0.45

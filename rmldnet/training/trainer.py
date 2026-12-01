@@ -9,6 +9,7 @@ import torch
 from filelock import FileLock, Timeout
 from torch.utils.data import DataLoader
 
+from ..config import parse_config
 from ..datasets import read_splits
 from ..datasets.integrity import check_splits
 from ..datasets.preprocessing import LaneDataset, collate
@@ -103,6 +104,10 @@ def train_run(config, output, device_name, resume, initialize, progress):
     if resume and initialize:
         raise ValueError("Choose checkpoint recovery or weight initialization")
     settings = config.training
+    if settings.gradient_checkpointing and (
+        config.model.name != "rmldnet" or settings.phase != "joint"
+    ):
+        raise ValueError("Gradient checkpointing requires joint RMLDNet training")
     if settings.phase == "defog" and (config.model.name != "rmldnet" or not config.model.defog):
         raise ValueError("Defog-only phase requires RMLDNet with defog enabled")
     if settings.phase == "defog" and config.data.name == "foggylane":
@@ -126,6 +131,8 @@ def train_run(config, output, device_name, resume, initialize, progress):
     configure_seed(settings.seed, settings.deterministic)
     model_spec = replace(config.model, pretrained=False) if resume or initialize else config.model
     model = build_model(model_spec).to(device)
+    if settings.gradient_checkpointing:
+        model.encoder.checkpoint_blocks = True
     if initialize:
         initial = read_checkpoint(initialize)
         if initial["config"]["model"]["name"] != config.model.name:
@@ -146,7 +153,7 @@ def train_run(config, output, device_name, resume, initialize, progress):
     best, history = math.inf, []
     if resume:
         restore = read_checkpoint(resume)
-        previous = restore["config"]
+        previous = parse_config(restore["config"]).to_dict()
         current = config.to_dict()
         for key in ("output", "workers", "epochs"):
             previous["training"].pop(key)

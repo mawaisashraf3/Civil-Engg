@@ -70,7 +70,7 @@ def main():
             f"{predictor.config.data.width} × {predictor.config.data.height}"
         )
         if page == "Image":
-            images(predictor)
+            images(predictor, demo_image=os.getenv("RMLDNET_DEMO_IMAGE"))
         elif page == "Video":
             videos(predictor)
         elif page == "Camera":

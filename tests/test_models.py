@@ -48,6 +48,27 @@ def test_swin_b_forward():
     gc.collect()
 
 
+def test_gradient_checkpointing_preserves_gradients():
+    torch.manual_seed(42)
+    model = build_model(ModelConfig(backbone="compact", width=16))
+    image = torch.rand(1, 3, 64, 96)
+    eager = model(image)["logits"]
+    eager.mean().backward()
+    gradient = {
+        name: param.grad.clone()
+        for name, param in model.named_parameters()
+        if param.grad is not None
+    }
+    model.zero_grad(set_to_none=True)
+    model.encoder.checkpoint_blocks = True
+    streamed = model(image)["logits"]
+    streamed.mean().backward()
+    torch.testing.assert_close(streamed, eager)
+    for name, param in model.named_parameters():
+        if name in gradient:
+            torch.testing.assert_close(param.grad, gradient[name])
+
+
 @pytest.mark.parametrize("fpn,defog", [(False, False), (True, False), (False, True)])
 def test_component_removal(fpn, defog):
     model = build_model(ModelConfig(backbone="compact", width=8, fpn=fpn, defog=defog))
