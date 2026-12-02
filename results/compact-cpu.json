@@ -1,0 +1,100 @@
+{
+  "1": {
+    "model": "rmldnet",
+    "device": "cpu",
+    "backend": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "torch": "2.7.1+cpu",
+    "cpu_threads": 2,
+    "batch_size": 1,
+    "input_size": [
+      96,
+      160
+    ],
+    "source_sizes": [
+      [
+        720,
+        1280
+      ]
+    ],
+    "warmup": 3,
+    "repetitions": 12,
+    "tracking": false,
+    "defog_bypassed": false,
+    "overlay_included": false,
+    "disk_and_video_encoding_included": false,
+    "parameters": 599137,
+    "parameter_bytes": 2396548,
+    "batch_ms": {
+      "p50": 36.70304999991458,
+      "p90": 49.4141999999556,
+      "p95": 49.795199999948636,
+      "p99": 50.04863999990903
+    },
+    "stage_mean_ms_per_image": {
+      "preprocess": 0.5809666666133732,
+      "defog": 0.0,
+      "model": 33.495933333369976,
+      "decode": 4.591491666587899,
+      "tracking": 0.0
+    },
+    "images_per_second": 25.038935544820017,
+    "cuda_peak_allocated_bytes": null,
+    "cuda_peak_reserved_bytes": null,
+    "process_lifetime_peak_rss_bytes": 354217984,
+    "synchronized_substage_mean_ms": {
+      "defog": 5.738979999932781,
+      "model": 24.363160000029893
+    },
+    "profiled_flops_partial": 91076688
+  },
+  "4": {
+    "model": "rmldnet",
+    "device": "cpu",
+    "backend": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "torch": "2.7.1+cpu",
+    "cpu_threads": 2,
+    "batch_size": 1,
+    "input_size": [
+      96,
+      160
+    ],
+    "source_sizes": [
+      [
+        720,
+        1280
+      ]
+    ],
+    "warmup": 3,
+    "repetitions": 12,
+    "tracking": false,
+    "defog_bypassed": false,
+    "overlay_included": false,
+    "disk_and_video_encoding_included": false,
+    "parameters": 599137,
+    "parameter_bytes": 2396548,
+    "batch_ms": {
+      "p50": 48.54385000021466,
+      "p90": 64.46612000013374,
+      "p95": 66.18437000008726,
+      "p99": 66.6105540000217
+    },
+    "stage_mean_ms_per_image": {
+      "preprocess": 0.6038166667394762,
+      "defog": 0.0,
+      "model": 40.645116666685986,
+      "decode": 5.765516666694263,
+      "tracking": 0.0
+    },
+    "images_per_second": 20.648223444045108,
+    "cuda_peak_allocated_bytes": null,
+    "cuda_peak_reserved_bytes": null,
+    "process_lifetime_peak_rss_bytes": 381984768,
+    "synchronized_substage_mean_ms": {
+      "defog": 8.430599999928745,
+      "model": 37.857949999988705
+    },
+    "profiled_flops_partial": 91076688
+  }
+}

@@ -59,6 +59,7 @@ class TrainingConfig:
     gradient_checkpointing: bool = False
     output: str = "runs/rmldnet"
     phase: str = "joint"
+    foreground_positive_weight: float = 1.0
     detection_weight: float = 1.0
     embedding_weight: float = 0.5
     iou_weight: float = 0.5
@@ -67,6 +68,8 @@ class TrainingConfig:
     def __post_init__(self):
         if min(self.epochs, self.batch_size) < 1 or min(self.workers, self.warmup_epochs) < 0:
             raise ValueError("Invalid epochs, batch size, worker count or warmup")
+        if not 0 < self.foreground_positive_weight < float("inf"):
+            raise ValueError("Foreground positive weight must be finite and positive")
         if self.lr <= 0 or min(self.weight_decay, self.grad_clip) < 0:
             raise ValueError("Invalid optimizer parameters")
         if self.phase not in {"joint", "defog"}:

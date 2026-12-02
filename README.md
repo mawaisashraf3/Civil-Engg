@@ -41,3 +41,9 @@ Open the workbench at the address shown in the terminal. Omit `--launch` to prep
 | Download packages, verify distributions, and publish changes | [GitHub delivery](docs/github-delivery.md) |
 
 The repository contains the new implementation and its test infrastructure. The original study checkpoints, licensed datasets, and original predictions are required to reproduce the manuscript's empirical tables.
+
+## Code and research resources
+
+The [foreground weighting study](docs/foreground-weight-study.md) includes the paired experiment, module interfaces, and device configuration. The [figure inventory](figures/original_14/manifest.json) records the 14 preserved manuscript assets. The [validated experiment figures](figures/experiments/) and [derived outputs](results/) are available beside their generation scripts.
+
+Use [CITATION.cff](CITATION.cff) and record the commit used in your experiments. The software is distributed under the [MIT license](LICENSE). Open a [GitHub issue](https://github.com/mawaisashraf3/Civil-Engg/issues) for a reproducible problem or a proposed change. The [delivery guide](docs/github-delivery.md) describes the contribution workflow.

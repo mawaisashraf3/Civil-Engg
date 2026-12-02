@@ -6,9 +6,11 @@ from torch.nn import functional as F
 from ..models.layers import resize
 
 
-def binary_terms(logits, truth):
+def binary_terms(logits, truth, positive_weight=1.0):
     logits, truth = logits.float(), truth.float()
-    bce = F.binary_cross_entropy_with_logits(logits, truth)
+    bce = F.binary_cross_entropy_with_logits(
+        logits, truth, pos_weight=logits.new_tensor(positive_weight)
+    )
     probability = logits.sigmoid()
     axes = (-2, -1)
     intersection = (probability * truth).sum(dim=axes)
@@ -75,7 +77,9 @@ def criterion(outputs, batch, config):
         ids = batch["instances"]
         truth = (ids > 0).unsqueeze(1)
         shape = truth.shape[-2:]
-        seg, iou = binary_terms(resize(outputs["logits"], shape), truth)
+        seg, iou = binary_terms(
+            resize(outputs["logits"], shape), truth, config.foreground_positive_weight
+        )
         center, _ = binary_terms(
             resize(outputs["center_logits"], shape), batch["center"].unsqueeze(1)
         )

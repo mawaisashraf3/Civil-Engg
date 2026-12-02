@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this software and record the commit used in your experiment."
+title: RMLDNet
+type: software
+authors:
+  - family-names: Ashraf
+    given-names: Muhammad Awais
+  - family-names: Wang
+    given-names: Hai-Chen
+  - family-names: Javeed
+    given-names: Muhammad Awais
+  - family-names: Wong
+    given-names: Kelvin K. L.
+repository-code: https://github.com/mawaisashraf3/Civil-Engg
+license: MIT

@@ -1,0 +1,1710 @@
+[
+  {
+    "model": "unet",
+    "seed": 42,
+    "history": [
+      {
+        "epoch": 1,
+        "learning_rate": 0.0005,
+        "train": {
+          "loss": 4.301337718963623,
+          "segmentation": 1.5418668389320374,
+          "instance": 2.2940537333488464,
+          "iou": 0.4654171019792557,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.802611827850342,
+          "segmentation": 1.5991501808166504,
+          "instance": 1.737351655960083,
+          "iou": 0.46611008048057556,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "learning_rate": 0.001,
+        "train": {
+          "loss": 3.768610119819641,
+          "segmentation": 1.55142742395401,
+          "instance": 1.7509669661521912,
+          "iou": 0.46621567010879517,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.5960347652435303,
+          "segmentation": 1.6270904541015625,
+          "instance": 1.4998409748077393,
+          "iou": 0.4691033363342285,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "learning_rate": 0.001,
+        "train": {
+          "loss": 3.147416591644287,
+          "segmentation": 1.578065574169159,
+          "instance": 1.1000746488571167,
+          "iou": 0.4692762792110443,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.427398204803467,
+          "segmentation": 1.578833818435669,
+          "instance": 1.3844890594482422,
+          "iou": 0.4640754461288452,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 4,
+        "learning_rate": 0.000994694642456936,
+        "train": {
+          "loss": 3.3027596473693848,
+          "segmentation": 1.5418434143066406,
+          "instance": 1.295307993888855,
+          "iou": 0.4656084328889847,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.901036500930786,
+          "segmentation": 1.5922167301177979,
+          "instance": 0.843123197555542,
+          "iou": 0.46569663286209106,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 5,
+        "learning_rate": 0.000978897082748417,
+        "train": {
+          "loss": 3.0269854068756104,
+          "segmentation": 1.539745032787323,
+          "instance": 1.0217386782169342,
+          "iou": 0.46550166606903076,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.9067745208740234,
+          "segmentation": 1.6044269800186157,
+          "instance": 0.8352296948432922,
+          "iou": 0.46711787581443787,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 6,
+        "learning_rate": 0.000952960212253649,
+        "train": {
+          "loss": 2.9721295833587646,
+          "segmentation": 1.5648359656333923,
+          "instance": 0.9386986494064331,
+          "iou": 0.4685949236154556,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.7088301181793213,
+          "segmentation": 1.6025021076202393,
+          "instance": 0.6393569707870483,
+          "iou": 0.466971218585968,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 7,
+        "learning_rate": 0.0009174634178000976,
+        "train": {
+          "loss": 2.6713308095932007,
+          "segmentation": 1.552914559841156,
+          "instance": 0.6513465940952301,
+          "iou": 0.4670695811510086,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.697423219680786,
+          "segmentation": 1.5930919647216797,
+          "instance": 0.6385959982872009,
+          "iou": 0.46573522686958313,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 8,
+        "learning_rate": 0.0008731996391191675,
+        "train": {
+          "loss": 2.649572491645813,
+          "segmentation": 1.5364667177200317,
+          "instance": 0.648216724395752,
+          "iou": 0.46488912403583527,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.570096015930176,
+          "segmentation": 1.5761909484863281,
+          "instance": 0.5301738381385803,
+          "iou": 0.4637312591075897,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 9,
+        "learning_rate": 0.0008211576558828984,
+        "train": {
+          "loss": 2.6203525066375732,
+          "segmentation": 1.5416259169578552,
+          "instance": 0.6132745444774628,
+          "iou": 0.4654519408941269,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.5026681423187256,
+          "segmentation": 1.5805604457855225,
+          "instance": 0.45820891857147217,
+          "iou": 0.46389880776405334,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 10,
+        "learning_rate": 0.0007624999999999999,
+        "train": {
+          "loss": 2.4237477779388428,
+          "segmentation": 1.5202299356460571,
+          "instance": 0.44119274616241455,
+          "iou": 0.4623250812292099,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.4920899868011475,
+          "segmentation": 1.5890445709228516,
+          "instance": 0.4384914040565491,
+          "iou": 0.4645540714263916,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 11,
+        "learning_rate": 0.0006985369865740378,
+        "train": {
+          "loss": 2.650529384613037,
+          "segmentation": 1.5375493168830872,
+          "instance": 0.6485497951507568,
+          "iou": 0.4644303023815155,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.498757839202881,
+          "segmentation": 1.591557264328003,
+          "instance": 0.4426524043083191,
+          "iou": 0.4645482301712036,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 12,
+        "learning_rate": 0.0006306974436292493,
+        "train": {
+          "loss": 2.339972496032715,
+          "segmentation": 1.53363835811615,
+          "instance": 0.3428584039211273,
+          "iou": 0.4634757339954376,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.4299819469451904,
+          "segmentation": 1.5798423290252686,
+          "instance": 0.3874076008796692,
+          "iou": 0.4627321660518646,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 13,
+        "learning_rate": 0.0005604967944535516,
+        "train": {
+          "loss": 2.299902319908142,
+          "segmentation": 1.5117791295051575,
+          "instance": 0.3277447670698166,
+          "iou": 0.4603784382343292,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.370574712753296,
+          "segmentation": 1.5585709810256958,
+          "instance": 0.3519277274608612,
+          "iou": 0.4600760340690613,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 14,
+        "learning_rate": 0.0004895032055464484,
+        "train": {
+          "loss": 2.411471128463745,
+          "segmentation": 1.4873907566070557,
+          "instance": 0.4669046849012375,
+          "iou": 0.45717568695545197,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3917315006256104,
+          "segmentation": 1.5471633672714233,
+          "instance": 0.386164128780365,
+          "iou": 0.4584040343761444,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 15,
+        "learning_rate": 0.00041930255637075066,
+        "train": {
+          "loss": 2.37868332862854,
+          "segmentation": 1.4876831769943237,
+          "instance": 0.43404704332351685,
+          "iou": 0.4569532573223114,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.38488507270813,
+          "segmentation": 1.5388821363449097,
+          "instance": 0.38890841603279114,
+          "iou": 0.45709463953971863,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 16,
+        "learning_rate": 0.0003514630134259623,
+        "train": {
+          "loss": 2.30795156955719,
+          "segmentation": 1.492565095424652,
+          "instance": 0.35821768641471863,
+          "iou": 0.4571688771247864,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3192405700683594,
+          "segmentation": 1.534471869468689,
+          "instance": 0.3284282088279724,
+          "iou": 0.4563406705856323,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 17,
+        "learning_rate": 0.0002875000000000001,
+        "train": {
+          "loss": 2.2725327014923096,
+          "segmentation": 1.4870035648345947,
+          "instance": 0.3293233960866928,
+          "iou": 0.45620574057102203,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.2906250953674316,
+          "segmentation": 1.5332683324813843,
+          "instance": 0.30132293701171875,
+          "iou": 0.45603373646736145,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 18,
+        "learning_rate": 0.00022884234411710158,
+        "train": {
+          "loss": 2.200631856918335,
+          "segmentation": 1.477565884590149,
+          "instance": 0.26834165304899216,
+          "iou": 0.4547242671251297,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.271850347518921,
+          "segmentation": 1.5338536500930786,
+          "instance": 0.2819973826408386,
+          "iou": 0.4559994041919708,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 19,
+        "learning_rate": 0.0001768003608808326,
+        "train": {
+          "loss": 2.1589077711105347,
+          "segmentation": 1.4743148684501648,
+          "instance": 0.23017074912786484,
+          "iou": 0.4544222205877304,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.2820210456848145,
+          "segmentation": 1.5328354835510254,
+          "instance": 0.29340603947639465,
+          "iou": 0.45577964186668396,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 20,
+        "learning_rate": 0.00013253658219990254,
+        "train": {
+          "loss": 2.122878670692444,
+          "segmentation": 1.4757596254348755,
+          "instance": 0.19275373220443726,
+          "iou": 0.4543653726577759,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.28096866607666,
+          "segmentation": 1.531815528869629,
+          "instance": 0.29355400800704956,
+          "iou": 0.4555990695953369,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 21,
+        "learning_rate": 9.703978774635096e-05,
+        "train": {
+          "loss": 2.2365362644195557,
+          "segmentation": 1.4767139554023743,
+          "instance": 0.3054152727127075,
+          "iou": 0.4544070065021515,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.279493808746338,
+          "segmentation": 1.5295809507369995,
+          "instance": 0.2946375906467438,
+          "iou": 0.4552752673625946,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 22,
+        "learning_rate": 7.110291725158313e-05,
+        "train": {
+          "loss": 2.1047327518463135,
+          "segmentation": 1.4646985530853271,
+          "instance": 0.18722916394472122,
+          "iou": 0.4528051018714905,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.272714376449585,
+          "segmentation": 1.526789903640747,
+          "instance": 0.29105904698371887,
+          "iou": 0.454865425825119,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 23,
+        "learning_rate": 5.5305357543063956e-05,
+        "train": {
+          "loss": 2.208412528038025,
+          "segmentation": 1.4758469462394714,
+          "instance": 0.27835703641176224,
+          "iou": 0.45420849323272705,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.267042636871338,
+          "segmentation": 1.5249258279800415,
+          "instance": 0.28750625252723694,
+          "iou": 0.4546106457710266,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 24,
+        "learning_rate": 5e-05,
+        "train": {
+          "loss": 2.395153045654297,
+          "segmentation": 1.5062218308448792,
+          "instance": 0.43026888370513916,
+          "iou": 0.4586624205112457,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.2601051330566406,
+          "segmentation": 1.5230458974838257,
+          "instance": 0.28269386291503906,
+          "iou": 0.45436549186706543,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      }
+    ],
+    "val": {
+      "dataset": "tusimple",
+      "split": "val",
+      "model": "unet",
+      "device": "cpu",
+      "frames": 4,
+      "tracking": false,
+      "sequence": false,
+      "defog_bypassed": false,
+      "raster_size": [
+        96,
+        160
+      ],
+      "line_width": 5,
+      "pixel_threshold": 0.45,
+      "pixel_source": "dense_network_probabilities",
+      "lane_iou_threshold": 0.5,
+      "pixels": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 9292,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 52148,
+        "foreground_iou": 0.0,
+        "background_iou": 0.8487630208333333,
+        "miou": 0.42438151041666666,
+        "accuracy": 0.8487630208333333
+      },
+      "instances": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scenarios": {
+        "highway": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 17,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "temporal": null,
+      "split_fingerprint": "5c2586ca333457c05b37c319abd5fcf0a9db749cc644a6c6fd38c1fcae626b4c",
+      "examples": []
+    },
+    "test": {
+      "dataset": "tusimple",
+      "split": "test",
+      "model": "unet",
+      "device": "cpu",
+      "frames": 4,
+      "tracking": false,
+      "sequence": false,
+      "defog_bypassed": false,
+      "raster_size": [
+        96,
+        160
+      ],
+      "line_width": 5,
+      "pixel_threshold": 0.45,
+      "pixel_source": "dense_network_probabilities",
+      "lane_iou_threshold": 0.5,
+      "pixels": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8132,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 53308,
+        "foreground_iou": 0.0,
+        "background_iou": 0.8676432291666667,
+        "miou": 0.43382161458333335,
+        "accuracy": 0.8676432291666667
+      },
+      "instances": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scenarios": {
+        "highway": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "temporal": null,
+      "split_fingerprint": "6602f08cdc8e9ef16b008fe306c7e8b6fc65b1ee29006cc8a0f1c3052aeed6e3",
+      "examples": []
+    }
+  },
+  {
+    "model": "scnn",
+    "seed": 42,
+    "history": [
+      {
+        "epoch": 1,
+        "learning_rate": 0.0005,
+        "train": {
+          "loss": 4.360995054244995,
+          "segmentation": 1.558872640132904,
+          "instance": 2.333604574203491,
+          "iou": 0.4685177057981491,
+          "samples": 8
+        },
+        "val": {
+          "loss": 4.4559221267700195,
+          "segmentation": 1.590803861618042,
+          "instance": 2.3987271785736084,
+          "iou": 0.4663911461830139,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "learning_rate": 0.001,
+        "train": {
+          "loss": 3.9232842922210693,
+          "segmentation": 1.553664743900299,
+          "instance": 1.9018357992172241,
+          "iou": 0.4677837938070297,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.8689651489257812,
+          "segmentation": 1.5899989604949951,
+          "instance": 1.8127179145812988,
+          "iou": 0.46624815464019775,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "learning_rate": 0.001,
+        "train": {
+          "loss": 3.6244252920150757,
+          "segmentation": 1.5535780787467957,
+          "instance": 1.6030969619750977,
+          "iou": 0.4677502512931824,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.492786407470703,
+          "segmentation": 1.583888292312622,
+          "instance": 1.4434168338775635,
+          "iou": 0.4654812514781952,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 4,
+        "learning_rate": 0.000994694642456936,
+        "train": {
+          "loss": 3.432076334953308,
+          "segmentation": 1.5507675409317017,
+          "instance": 1.4138882756233215,
+          "iou": 0.4674205482006073,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.2613563537597656,
+          "segmentation": 1.581266164779663,
+          "instance": 1.2148996591567993,
+          "iou": 0.46519041061401367,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 5,
+        "learning_rate": 0.000978897082748417,
+        "train": {
+          "loss": 3.247953176498413,
+          "segmentation": 1.547860026359558,
+          "instance": 1.233006238937378,
+          "iou": 0.4670867919921875,
+          "samples": 8
+        },
+        "val": {
+          "loss": 3.056583881378174,
+          "segmentation": 1.578758716583252,
+          "instance": 1.012948989868164,
+          "iou": 0.46487608551979065,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 6,
+        "learning_rate": 0.000952960212253649,
+        "train": {
+          "loss": 2.975648283958435,
+          "segmentation": 1.5464774370193481,
+          "instance": 0.962256520986557,
+          "iou": 0.4669143408536911,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.927445411682129,
+          "segmentation": 1.572426676750183,
+          "instance": 0.8909653425216675,
+          "iou": 0.4640534520149231,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 7,
+        "learning_rate": 0.0009174634178000976,
+        "train": {
+          "loss": 2.8976792097091675,
+          "segmentation": 1.5417083501815796,
+          "instance": 0.8897409439086914,
+          "iou": 0.46622996032238007,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.865264892578125,
+          "segmentation": 1.5646969079971313,
+          "instance": 0.8375434875488281,
+          "iou": 0.46302467584609985,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 8,
+        "learning_rate": 0.0008731996391191675,
+        "train": {
+          "loss": 2.7580742835998535,
+          "segmentation": 1.5370208621025085,
+          "instance": 0.7555130422115326,
+          "iou": 0.46554040908813477,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.775726318359375,
+          "segmentation": 1.5615102052688599,
+          "instance": 0.7516703605651855,
+          "iou": 0.4625457525253296,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 9,
+        "learning_rate": 0.0008211576558828984,
+        "train": {
+          "loss": 2.6151115894317627,
+          "segmentation": 1.5354450345039368,
+          "instance": 0.6143703758716583,
+          "iou": 0.46529625356197357,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.700587749481201,
+          "segmentation": 1.5598140954971313,
+          "instance": 0.6785115003585815,
+          "iou": 0.4622620940208435,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 10,
+        "learning_rate": 0.0007624999999999999,
+        "train": {
+          "loss": 2.544643521308899,
+          "segmentation": 1.5317466855049133,
+          "instance": 0.5482174754142761,
+          "iou": 0.46467943489551544,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.62998628616333,
+          "segmentation": 1.5580803155899048,
+          "instance": 0.6099730134010315,
+          "iou": 0.461932897567749,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 11,
+        "learning_rate": 0.0006985369865740378,
+        "train": {
+          "loss": 2.502983808517456,
+          "segmentation": 1.5311422944068909,
+          "instance": 0.507279247045517,
+          "iou": 0.4645622968673706,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.5816524028778076,
+          "segmentation": 1.5555697679519653,
+          "instance": 0.5646042823791504,
+          "iou": 0.46147841215133667,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 12,
+        "learning_rate": 0.0006306974436292493,
+        "train": {
+          "loss": 2.439361095428467,
+          "segmentation": 1.5263569355010986,
+          "instance": 0.4493263065814972,
+          "iou": 0.46367794275283813,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.525790214538574,
+          "segmentation": 1.5544164180755615,
+          "instance": 0.5101723670959473,
+          "iou": 0.46120142936706543,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 13,
+        "learning_rate": 0.0005604967944535516,
+        "train": {
+          "loss": 2.3726422786712646,
+          "segmentation": 1.525250256061554,
+          "instance": 0.38401009142398834,
+          "iou": 0.46338196098804474,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.4724550247192383,
+          "segmentation": 1.5518808364868164,
+          "instance": 0.4598330855369568,
+          "iou": 0.46074098348617554,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 14,
+        "learning_rate": 0.0004895032055464484,
+        "train": {
+          "loss": 2.356769561767578,
+          "segmentation": 1.52582186460495,
+          "instance": 0.3675365149974823,
+          "iou": 0.4634111523628235,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.4491677284240723,
+          "segmentation": 1.5479326248168945,
+          "instance": 0.44112369418144226,
+          "iou": 0.46011126041412354,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 15,
+        "learning_rate": 0.00041930255637075066,
+        "train": {
+          "loss": 2.3532601594924927,
+          "segmentation": 1.5219156742095947,
+          "instance": 0.36858992278575897,
+          "iou": 0.46275459229946136,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.4359633922576904,
+          "segmentation": 1.545230746269226,
+          "instance": 0.431060791015625,
+          "iou": 0.45967185497283936,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 16,
+        "learning_rate": 0.0003514630134259623,
+        "train": {
+          "loss": 2.314549446105957,
+          "segmentation": 1.5208890438079834,
+          "instance": 0.3311100900173187,
+          "iou": 0.4625503867864609,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.4114561080932617,
+          "segmentation": 1.5436999797821045,
+          "instance": 0.40834522247314453,
+          "iou": 0.45941102504730225,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 17,
+        "learning_rate": 0.0002875000000000001,
+        "train": {
+          "loss": 2.273354172706604,
+          "segmentation": 1.5178143382072449,
+          "instance": 0.29348666965961456,
+          "iou": 0.46205320954322815,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3891191482543945,
+          "segmentation": 1.5421414375305176,
+          "instance": 0.3878265619277954,
+          "iou": 0.45915108919143677,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 18,
+        "learning_rate": 0.00022884234411710158,
+        "train": {
+          "loss": 2.2561389207839966,
+          "segmentation": 1.516594409942627,
+          "instance": 0.2777198404073715,
+          "iou": 0.46182459592819214,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3640613555908203,
+          "segmentation": 1.5400723218917847,
+          "instance": 0.36517566442489624,
+          "iou": 0.45881351828575134,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 19,
+        "learning_rate": 0.0001768003608808326,
+        "train": {
+          "loss": 2.2596720457077026,
+          "segmentation": 1.5178665518760681,
+          "instance": 0.2798270136117935,
+          "iou": 0.4619784951210022,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3468236923217773,
+          "segmentation": 1.5375996828079224,
+          "instance": 0.3508031666278839,
+          "iou": 0.458420991897583,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 20,
+        "learning_rate": 0.00013253658219990254,
+        "train": {
+          "loss": 2.232599377632141,
+          "segmentation": 1.5143712759017944,
+          "instance": 0.25680969655513763,
+          "iou": 0.46141842007637024,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.335944175720215,
+          "segmentation": 1.535526990890503,
+          "instance": 0.3423278033733368,
+          "iou": 0.4580894112586975,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 21,
+        "learning_rate": 9.703978774635096e-05,
+        "train": {
+          "loss": 2.2399851083755493,
+          "segmentation": 1.512076199054718,
+          "instance": 0.2668631821870804,
+          "iou": 0.4610458314418793,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3315582275390625,
+          "segmentation": 1.5339463949203491,
+          "instance": 0.33977651596069336,
+          "iou": 0.45783543586730957,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 22,
+        "learning_rate": 7.110291725158313e-05,
+        "train": {
+          "loss": 2.2280707359313965,
+          "segmentation": 1.5117769241333008,
+          "instance": 0.2553299516439438,
+          "iou": 0.4609638750553131,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3290343284606934,
+          "segmentation": 1.5330640077590942,
+          "instance": 0.3382800817489624,
+          "iou": 0.45769017934799194,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 23,
+        "learning_rate": 5.5305357543063956e-05,
+        "train": {
+          "loss": 2.243505120277405,
+          "segmentation": 1.5114050507545471,
+          "instance": 0.27119335532188416,
+          "iou": 0.4609066843986511,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.3269777297973633,
+          "segmentation": 1.5324878692626953,
+          "instance": 0.33689650893211365,
+          "iou": 0.4575934112071991,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      },
+      {
+        "epoch": 24,
+        "learning_rate": 5e-05,
+        "train": {
+          "loss": 2.233357787132263,
+          "segmentation": 1.5117306113243103,
+          "instance": 0.2606830820441246,
+          "iou": 0.46094411611557007,
+          "samples": 8
+        },
+        "val": {
+          "loss": 2.325545072555542,
+          "segmentation": 1.5321040153503418,
+          "instance": 0.33591413497924805,
+          "iou": 0.4575268626213074,
+          "samples": 4,
+          "pixels": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9292,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tn": 52148,
+            "foreground_iou": 0.0,
+            "background_iou": 0.8487630208333333,
+            "miou": 0.42438151041666666,
+            "accuracy": 0.8487630208333333
+          }
+        }
+      }
+    ],
+    "val": {
+      "dataset": "tusimple",
+      "split": "val",
+      "model": "scnn",
+      "device": "cpu",
+      "frames": 4,
+      "tracking": false,
+      "sequence": false,
+      "defog_bypassed": false,
+      "raster_size": [
+        96,
+        160
+      ],
+      "line_width": 5,
+      "pixel_threshold": 0.45,
+      "pixel_source": "dense_network_probabilities",
+      "lane_iou_threshold": 0.5,
+      "pixels": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 9292,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 52148,
+        "foreground_iou": 0.0,
+        "background_iou": 0.8487630208333333,
+        "miou": 0.42438151041666666,
+        "accuracy": 0.8487630208333333
+      },
+      "instances": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 17,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scenarios": {
+        "highway": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 17,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "temporal": null,
+      "split_fingerprint": "5c2586ca333457c05b37c319abd5fcf0a9db749cc644a6c6fd38c1fcae626b4c",
+      "examples": []
+    },
+    "test": {
+      "dataset": "tusimple",
+      "split": "test",
+      "model": "scnn",
+      "device": "cpu",
+      "frames": 4,
+      "tracking": false,
+      "sequence": false,
+      "defog_bypassed": false,
+      "raster_size": [
+        96,
+        160
+      ],
+      "line_width": 5,
+      "pixel_threshold": 0.45,
+      "pixel_source": "dense_network_probabilities",
+      "lane_iou_threshold": 0.5,
+      "pixels": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 8132,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tn": 53308,
+        "foreground_iou": 0.0,
+        "background_iou": 0.8676432291666667,
+        "miou": 0.43382161458333335,
+        "accuracy": 0.8676432291666667
+      },
+      "instances": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 15,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "scenarios": {
+        "highway": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "temporal": null,
+      "split_fingerprint": "6602f08cdc8e9ef16b008fe306c7e8b6fc65b1ee29006cc8a0f1c3052aeed6e3",
+      "examples": []
+    }
+  }
+]
