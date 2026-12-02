@@ -31,9 +31,7 @@ from rmldnet.config import load_config
 from rmldnet.evaluation.runner import evaluate
 
 config = load_config("configs/tusimple-swin-b-pilot.yaml")
-report = evaluate(
-    "runs/tusimple-swin-b-pilot/best.pt", config.data, split="test", device="cpu"
-)
+report = evaluate("runs/tusimple-swin-b-pilot/best.pt", config.data, split="test", device="cpu")
 print(report["instances"]["f1"])
 ```
 
