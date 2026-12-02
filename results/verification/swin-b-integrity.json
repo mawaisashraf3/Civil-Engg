@@ -1,0 +1,33 @@
+{
+  "splits": {
+    "train": {
+      "images": 8,
+      "lanes": 31,
+      "groups": 8,
+      "scenarios": {
+        "highway": 8
+      },
+      "fingerprint": "eb63d229778f0277da6cc5b3fd0e34d999e771f4ac15d5614a9a06bb3c15639f"
+    },
+    "val": {
+      "images": 4,
+      "lanes": 17,
+      "groups": 4,
+      "scenarios": {
+        "highway": 4
+      },
+      "fingerprint": "b4f927eb0a224d45cbcc7c5557b4a0121ea5eae7ec9b534db7379cf85813fdd7"
+    },
+    "test": {
+      "images": 4,
+      "lanes": 15,
+      "groups": 4,
+      "scenarios": {
+        "highway": 4
+      },
+      "fingerprint": "9ef633dd17c591a8d3ea59a894f1589ab6fe72251547abcf8bccf6bbfd0865ba"
+    }
+  },
+  "errors": [],
+  "decoded_image_hashes": true
+}

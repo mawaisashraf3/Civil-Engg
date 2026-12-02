@@ -1,0 +1,33 @@
+{
+  "protocol": "synthetic_geometry",
+  "seed": 42,
+  "frames": 120,
+  "fps": 30,
+  "observation_noise_normalized_x": 0.008,
+  "configured_dropout_probability": 0.1,
+  "dropped_detections": 29,
+  "frame_only": {
+    "frames": 120,
+    "ground_truth_links": 238,
+    "paired_links": 172,
+    "continuity": 0.7226890756302521,
+    "id_changes": 0,
+    "id_links": 0,
+    "id_change_rate": null,
+    "mean_normalized_motion_error": 0.009645452816348002,
+    "motion_error_rows": 4300,
+    "predicted_only_outputs": 0
+  },
+  "kalman": {
+    "frames": 120,
+    "ground_truth_links": 238,
+    "paired_links": 238,
+    "continuity": 1.0,
+    "id_changes": 0,
+    "id_links": 238,
+    "id_change_rate": 0.0,
+    "mean_normalized_motion_error": 0.0007257882601457085,
+    "motion_error_rows": 5950,
+    "predicted_only_outputs": 29
+  }
+}

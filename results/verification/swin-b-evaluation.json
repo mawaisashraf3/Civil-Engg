@@ -1,0 +1,73 @@
+{
+  "dataset": "tusimple",
+  "split": "test",
+  "model": "rmldnet",
+  "device": "cpu",
+  "frames": 4,
+  "tracking": false,
+  "sequence": false,
+  "defog_bypassed": false,
+  "raster_size": [
+    320,
+    800
+  ],
+  "line_width": 8,
+  "pixel_threshold": 0.45,
+  "pixel_source": "dense_network_probabilities",
+  "lane_iou_threshold": 0.5,
+  "pixels": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 49292,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tn": 974708,
+    "foreground_iou": 0.0,
+    "background_iou": 0.95186328125,
+    "miou": 0.475931640625,
+    "accuracy": 0.95186328125
+  },
+  "instances": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 15,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "scenarios": {
+    "highway": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 15,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "temporal": null,
+  "split_fingerprint": "6602f08cdc8e9ef16b008fe306c7e8b6fc65b1ee29006cc8a0f1c3052aeed6e3",
+  "examples": [
+    {
+      "image": "clips/0530/1492626760788443246_0/20.jpg",
+      "false_positive": 0,
+      "false_negative": 4
+    },
+    {
+      "image": "clips/0530/1492627171538356342_0/20.jpg",
+      "false_positive": 0,
+      "false_negative": 4
+    },
+    {
+      "image": "clips/0530/1492627288467128445_0/20.jpg",
+      "false_positive": 0,
+      "false_negative": 4
+    },
+    {
+      "image": "clips/0530/1492626397007603377_0/20.jpg",
+      "false_positive": 0,
+      "false_negative": 3
+    }
+  ]
+}

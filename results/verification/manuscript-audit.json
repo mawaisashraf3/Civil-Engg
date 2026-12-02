@@ -1,0 +1,701 @@
+{
+  "metric_comparison_tables": [
+    {
+      "caption": "Table 1. Quantitative comparison of lane detection performance on the CULane dataset.",
+      "rows": [
+        {
+          "method": "SCNN",
+          "precision": 79.2,
+          "recall": 92.5,
+          "reported_f1": 68.3,
+          "harmonic_f1_percent": 85.3349,
+          "difference_pp": -17.0349,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 68.9,
+          "reported_accuracy_percent": 93.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 74.421,
+            "binary_miou_percent": 83.2025
+          }
+        },
+        {
+          "method": "LaneATT",
+          "precision": 85.6,
+          "recall": 88.3,
+          "reported_f1": 66.4,
+          "harmonic_f1_percent": 86.929,
+          "difference_pp": -20.529,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 71.5,
+          "reported_accuracy_percent": 90.1,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 76.8801,
+            "binary_miou_percent": 81.0608
+          }
+        },
+        {
+          "method": "CondLaneNet",
+          "precision": 83.8,
+          "recall": 85.5,
+          "reported_f1": 77.2,
+          "harmonic_f1_percent": 84.6415,
+          "difference_pp": -7.4415,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 87.1,
+          "reported_accuracy_percent": 91.4,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 73.3725,
+            "binary_miou_percent": 81.0508
+          }
+        },
+        {
+          "method": "CLRNet",
+          "precision": 86.5,
+          "recall": 89.2,
+          "reported_f1": 82.8,
+          "harmonic_f1_percent": 87.8293,
+          "difference_pp": -5.0293,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 83.7,
+          "reported_accuracy_percent": 92.3,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 78.2996,
+            "binary_miou_percent": 83.8186
+          }
+        },
+        {
+          "method": "UFLD",
+          "precision": 93.8,
+          "recall": 89.2,
+          "reported_f1": 86.3,
+          "harmonic_f1_percent": 91.4422,
+          "difference_pp": -5.1422,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 84.9,
+          "reported_accuracy_percent": 91.8,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 84.2336,
+            "binary_miou_percent": 84.8202
+          }
+        },
+        {
+          "method": "SCL",
+          "precision": 95.6,
+          "recall": 87.5,
+          "reported_f1": 88.5,
+          "harmonic_f1_percent": 91.3708,
+          "difference_pp": -2.8708,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 88.7,
+          "reported_accuracy_percent": 93.1,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 84.1126,
+            "binary_miou_percent": 86.6206
+          }
+        },
+        {
+          "method": "UNet",
+          "precision": 92.8,
+          "recall": 86.2,
+          "reported_f1": 85.2,
+          "harmonic_f1_percent": 89.3783,
+          "difference_pp": -4.1783,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 87.3,
+          "reported_accuracy_percent": 92.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 80.7964,
+            "binary_miou_percent": 84.9193
+          }
+        },
+        {
+          "method": "RMLDNet (Ours)",
+          "precision": 95.5,
+          "recall": 88.6,
+          "reported_f1": 89.6,
+          "harmonic_f1_percent": 91.9207,
+          "difference_pp": -2.3207,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 89.5,
+          "reported_accuracy_percent": 93.1,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.0493,
+            "binary_miou_percent": 86.8455
+          }
+        }
+      ],
+      "column_maxima": {
+        "p (%)": {
+          "value": 95.6,
+          "methods": [
+            "SCL"
+          ]
+        },
+        "r (%)": {
+          "value": 92.5,
+          "methods": [
+            "SCNN"
+          ]
+        },
+        "iou (%)": {
+          "value": 89.5,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "f1 (%)": {
+          "value": 89.6,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "acc (%)": {
+          "value": 93.5,
+          "methods": [
+            "SCNN"
+          ]
+        },
+        "fps": {
+          "value": 150.0,
+          "methods": [
+            "LaneATT"
+          ]
+        }
+      }
+    },
+    {
+      "caption": "Table 2. Quantitative comparison of lane detection performance on the BDD100K dataset.",
+      "rows": [
+        {
+          "method": "SCNN",
+          "precision": 90.9,
+          "recall": 91.7,
+          "reported_f1": 74.9,
+          "harmonic_f1_percent": 91.2982,
+          "difference_pp": -16.3982,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 71.4,
+          "reported_accuracy_percent": 88.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 83.9897,
+            "binary_miou_percent": 77.5008
+          }
+        },
+        {
+          "method": "LaneATT",
+          "precision": 91.6,
+          "recall": 89.5,
+          "reported_f1": 90.1,
+          "harmonic_f1_percent": 90.5378,
+          "difference_pp": -0.4378,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 89.4,
+          "reported_accuracy_percent": 91.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 82.7115,
+            "binary_miou_percent": 84.193
+          }
+        },
+        {
+          "method": "CondLaneNet",
+          "precision": 91.1,
+          "recall": 90.8,
+          "reported_f1": 89.2,
+          "harmonic_f1_percent": 90.9498,
+          "difference_pp": -1.7498,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 88.8,
+          "reported_accuracy_percent": 91.4,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 83.4017,
+            "binary_miou_percent": 84.1288
+          }
+        },
+        {
+          "method": "CLRNet",
+          "precision": 90.9,
+          "recall": 90.6,
+          "reported_f1": 91.8,
+          "harmonic_f1_percent": 90.7498,
+          "difference_pp": 1.0502,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 89.1,
+          "reported_accuracy_percent": 94.8,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 83.0659,
+            "binary_miou_percent": 88.0427
+          }
+        },
+        {
+          "method": "UFLD",
+          "precision": 90.7,
+          "recall": 89.2,
+          "reported_f1": 91.1,
+          "harmonic_f1_percent": 89.9437,
+          "difference_pp": 1.1563,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.8,
+          "reported_accuracy_percent": 92.8,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 81.7252,
+            "binary_miou_percent": 85.553
+          }
+        },
+        {
+          "method": "SCL",
+          "precision": 91.8,
+          "recall": 92.9,
+          "reported_f1": 89.8,
+          "harmonic_f1_percent": 92.3467,
+          "difference_pp": -2.5467,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 87.9,
+          "reported_accuracy_percent": 90.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.7816,
+            "binary_miou_percent": 81.7628
+          }
+        },
+        {
+          "method": "UNet",
+          "precision": 92.1,
+          "recall": 91.2,
+          "reported_f1": 91.9,
+          "harmonic_f1_percent": 91.6478,
+          "difference_pp": 0.2522,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 91.1,
+          "reported_accuracy_percent": 92.9,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 84.5832,
+            "binary_miou_percent": 86.4764
+          }
+        },
+        {
+          "method": "RMLDNet (Ours)",
+          "precision": 92.4,
+          "recall": 92.4,
+          "reported_f1": 92.7,
+          "harmonic_f1_percent": 92.4,
+          "difference_pp": 0.3,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 91.5,
+          "reported_accuracy_percent": 93.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.8736,
+            "binary_miou_percent": 87.5637
+          }
+        }
+      ],
+      "column_maxima": {
+        "p (%)": {
+          "value": 92.4,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "r (%)": {
+          "value": 92.9,
+          "methods": [
+            "SCL"
+          ]
+        },
+        "iou (%)": {
+          "value": 91.5,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "f1 (%)": {
+          "value": 92.7,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "acc (%)": {
+          "value": 94.8,
+          "methods": [
+            "CLRNet"
+          ]
+        },
+        "fps": {
+          "value": 210.0,
+          "methods": [
+            "SCNN"
+          ]
+        }
+      }
+    },
+    {
+      "caption": "Table 3. Quantitative comparison of lane detection performance on the TuSimple dataset.",
+      "rows": [
+        {
+          "method": "SCNN",
+          "precision": 89.9,
+          "recall": 92.5,
+          "reported_f1": 70.4,
+          "harmonic_f1_percent": 91.1815,
+          "difference_pp": -20.7815,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 69.5,
+          "reported_accuracy_percent": 84.6,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 83.7922,
+            "binary_miou_percent": 54.1211
+          }
+        },
+        {
+          "method": "LaneATT",
+          "precision": 93.5,
+          "recall": 94.3,
+          "reported_f1": 92.7,
+          "harmonic_f1_percent": 93.8983,
+          "difference_pp": -1.1983,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.2,
+          "reported_accuracy_percent": 95.8,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 88.4984,
+            "binary_miou_percent": 91.1465
+          }
+        },
+        {
+          "method": "CondLaneNet",
+          "precision": 92.6,
+          "recall": 91.8,
+          "reported_f1": 91.4,
+          "harmonic_f1_percent": 92.1983,
+          "difference_pp": -0.7983,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 89.3,
+          "reported_accuracy_percent": 94.8,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.5258,
+            "binary_miou_percent": 89.0097
+          }
+        },
+        {
+          "method": "CLRNet",
+          "precision": 93.9,
+          "recall": 95.5,
+          "reported_f1": 93.4,
+          "harmonic_f1_percent": 94.6932,
+          "difference_pp": -1.2932,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.1,
+          "reported_accuracy_percent": 95.6,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 89.9213,
+            "binary_miou_percent": 91.3389
+          }
+        },
+        {
+          "method": "UFLD",
+          "precision": 88.5,
+          "recall": 83.2,
+          "reported_f1": 85.1,
+          "harmonic_f1_percent": 85.7682,
+          "difference_pp": -0.6682,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 89.2,
+          "reported_accuracy_percent": 89.8,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 75.0826,
+            "binary_miou_percent": 80.1782
+          }
+        },
+        {
+          "method": "SCL",
+          "precision": 94.5,
+          "recall": 93.9,
+          "reported_f1": 91.9,
+          "harmonic_f1_percent": 94.199,
+          "difference_pp": -2.299,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.2,
+          "reported_accuracy_percent": 94.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 89.0342,
+            "binary_miou_percent": 89.5482
+          }
+        },
+        {
+          "method": "UNet",
+          "precision": 92.3,
+          "recall": 91.7,
+          "reported_f1": 92.9,
+          "harmonic_f1_percent": 91.999,
+          "difference_pp": 0.901,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.5,
+          "reported_accuracy_percent": 93.9,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.1835,
+            "binary_miou_percent": 87.8944
+          }
+        },
+        {
+          "method": "RMLDNet (Ours)",
+          "precision": 95.8,
+          "recall": 96.2,
+          "reported_f1": 92.5,
+          "harmonic_f1_percent": 95.9996,
+          "difference_pp": -3.4996,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.6,
+          "reported_accuracy_percent": 97.3,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 92.3069,
+            "binary_miou_percent": 94.1565
+          }
+        }
+      ],
+      "column_maxima": {
+        "p (%)": {
+          "value": 95.8,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "r (%)": {
+          "value": 96.2,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "iou (%)": {
+          "value": 90.6,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "f1 (%)": {
+          "value": 93.4,
+          "methods": [
+            "CLRNet"
+          ]
+        },
+        "acc (%)": {
+          "value": 97.3,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "fps": {
+          "value": 250.0,
+          "methods": [
+            "LaneATT"
+          ]
+        }
+      }
+    },
+    {
+      "caption": "Table 4. Quantitative comparison of lane detection performance on the FoggyLane dataset.",
+      "rows": [
+        {
+          "method": "SCNN",
+          "precision": 90.1,
+          "recall": 90.5,
+          "reported_f1": 89.1,
+          "harmonic_f1_percent": 90.2996,
+          "difference_pp": -1.1996,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 85.5,
+          "reported_accuracy_percent": 90.4,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 82.3147,
+            "binary_miou_percent": 82.4802
+          }
+        },
+        {
+          "method": "LaneATT",
+          "precision": 91.5,
+          "recall": 92.1,
+          "reported_f1": 90.8,
+          "harmonic_f1_percent": 91.799,
+          "difference_pp": -0.999,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 89.5,
+          "reported_accuracy_percent": 91.2,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 84.8412,
+            "binary_miou_percent": 83.7503
+          }
+        },
+        {
+          "method": "CondLaneNet",
+          "precision": 91.1,
+          "recall": 91.4,
+          "reported_f1": 92.2,
+          "harmonic_f1_percent": 91.2498,
+          "difference_pp": 0.9502,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 90.8,
+          "reported_accuracy_percent": 92.4,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 83.9076,
+            "binary_miou_percent": 85.6596
+          }
+        },
+        {
+          "method": "CLRNet",
+          "precision": 92.2,
+          "recall": 94.5,
+          "reported_f1": 91.4,
+          "harmonic_f1_percent": 93.3358,
+          "difference_pp": -1.9358,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 91.2,
+          "reported_accuracy_percent": 93.1,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 87.5044,
+            "binary_miou_percent": 87.0766
+          }
+        },
+        {
+          "method": "UFLD",
+          "precision": 90.8,
+          "recall": 89.6,
+          "reported_f1": 86.1,
+          "harmonic_f1_percent": 90.196,
+          "difference_pp": -4.096,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 91.4,
+          "reported_accuracy_percent": 90.5,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 82.1427,
+            "binary_miou_percent": 82.6345
+          }
+        },
+        {
+          "method": "SCL",
+          "precision": 91.5,
+          "recall": 92.5,
+          "reported_f1": 90.4,
+          "harmonic_f1_percent": 91.9973,
+          "difference_pp": -1.5973,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 91.2,
+          "reported_accuracy_percent": 91.9,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.1805,
+            "binary_miou_percent": 85.012
+          }
+        },
+        {
+          "method": "UNet",
+          "precision": 92.7,
+          "recall": 92.2,
+          "reported_f1": 92.4,
+          "harmonic_f1_percent": 92.4493,
+          "difference_pp": -0.0493,
+          "compatible_after_rounding": true,
+          "reported_iou_percent": 92.5,
+          "reported_accuracy_percent": 92.2,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 85.9588,
+            "binary_miou_percent": 85.5152
+          }
+        },
+        {
+          "method": "RMLDNet (Ours)",
+          "precision": 93.4,
+          "recall": 92.3,
+          "reported_f1": 93.4,
+          "harmonic_f1_percent": 92.8467,
+          "difference_pp": 0.5533,
+          "compatible_after_rounding": false,
+          "reported_iou_percent": 92.7,
+          "reported_accuracy_percent": 92.7,
+          "overlap_if_one_binary_confusion_matrix": {
+            "feasible_confusion": true,
+            "foreground_iou_percent": 86.6485,
+            "binary_miou_percent": 86.3883
+          }
+        }
+      ],
+      "column_maxima": {
+        "p (%)": {
+          "value": 93.4,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "r (%)": {
+          "value": 94.5,
+          "methods": [
+            "CLRNet"
+          ]
+        },
+        "iou (%)": {
+          "value": 92.7,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "f1 (%)": {
+          "value": 93.4,
+          "methods": [
+            "RMLDNet (Ours)"
+          ]
+        },
+        "acc (%)": {
+          "value": 93.1,
+          "methods": [
+            "CLRNet"
+          ]
+        },
+        "fps": {
+          "value": 287.0,
+          "methods": [
+            "SCNN"
+          ]
+        }
+      }
+    }
+  ],
+  "ablations": [
+    {
+      "caption": "Table 5. Ablation results on TuSimple, CULane, BDD100K, and FoggyLane, reported using F1-score (%) and inference speed (FPS).",
+      "duplicates": [
+        [
+          "A",
+          "B"
+        ]
+      ]
+    }
+  ],
+  "checked_rows": 32,
+  "incompatible_rows": 31
+}

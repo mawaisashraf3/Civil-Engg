@@ -1,0 +1,51 @@
+{
+  "model": "rmldnet",
+  "device": "cpu",
+  "backend": "Intel64 Family 6 Model 61 Stepping 4, GenuineIntel",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "torch": "2.7.1+cpu",
+  "cpu_threads": 2,
+  "batch_size": 1,
+  "input_size": [
+    320,
+    800
+  ],
+  "source_sizes": [
+    [
+      320,
+      800
+    ]
+  ],
+  "warmup": 2,
+  "repetitions": 5,
+  "tracking": false,
+  "defog_bypassed": false,
+  "overlay_included": true,
+  "disk_and_video_encoding_included": false,
+  "parameters": 87316605,
+  "parameter_bytes": 349266420,
+  "batch_ms": {
+    "p50": 11728.093399986392,
+    "p90": 16011.110280000139,
+    "p95": 16792.09463999723,
+    "p99": 17416.882127994904
+  },
+  "stage_mean_ms_per_image": {
+    "preprocess": 14.340599998831749,
+    "defog": 0.0,
+    "model": 11519.722839992028,
+    "decode": 24.805120000382885,
+    "tracking": 0.0
+  },
+  "images_per_second": 0.08650548230481313,
+  "cuda_peak_allocated_bytes": null,
+  "cuda_peak_reserved_bytes": null,
+  "process_lifetime_peak_rss_bytes": 889544704,
+  "synchronized_substage_mean_ms": {
+    "defog": 297.7380200056359,
+    "model": 8727.679139992688
+  },
+  "weights": "random",
+  "name": "Swin-B CPU forward smoke benchmark",
+  "source": "artificial road fixture"
+}

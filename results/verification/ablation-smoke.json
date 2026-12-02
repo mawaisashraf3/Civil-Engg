@@ -1,0 +1,598 @@
+{
+  "runs": [
+    {
+      "condition": "rmldnet-lr0.001-fpn0-defog0-track0",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": false,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn0-defog0\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn0-defog0-track1",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": true,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn0-defog0\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn0-defog1-track0",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": false,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn0-defog1\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn0-defog1-track1",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": true,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn0-defog1\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn1-defog0-track0",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": false,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn1-defog0\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn1-defog0-track1",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": true,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn1-defog0\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn1-defog1-track0",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": false,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn1-defog1\\seed42\\best.pt"
+    },
+    {
+      "condition": "rmldnet-lr0.001-fpn1-defog1-track1",
+      "seed": 42,
+      "report": {
+        "dataset": "canonical",
+        "split": "val",
+        "model": "rmldnet",
+        "device": "cpu",
+        "frames": 4,
+        "tracking": true,
+        "sequence": true,
+        "defog_bypassed": false,
+        "raster_size": [
+          64,
+          96
+        ],
+        "line_width": 5,
+        "pixel_threshold": 0.45,
+        "pixel_source": "decoded_polylines",
+        "lane_iou_threshold": 0.5,
+        "pixels": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tn": 21583,
+          "foreground_iou": 0.0,
+          "background_iou": 0.8782145182291666,
+          "miou": 0.4391072591145833,
+          "accuracy": 0.8782145182291666
+        },
+        "instances": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 8,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "scenarios": {
+          "synthetic-road": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 8,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "temporal": {
+          "frames": 4,
+          "ground_truth_links": 6,
+          "paired_links": 0,
+          "continuity": 0.0,
+          "id_changes": 0,
+          "id_links": 0,
+          "id_change_rate": null,
+          "mean_normalized_motion_error": null,
+          "motion_error_rows": 0,
+          "predicted_only_outputs": 0
+        },
+        "split_fingerprint": "ea7b0970906685ad895ff5fa0e0c99f8a3fe71696d2304fa50de087ecafe7c21",
+        "examples": []
+      },
+      "checkpoint": "runs\\ablation-smoke\\rmldnet-lr0.001-fpn1-defog1\\seed42\\best.pt"
+    }
+  ],
+  "f1_by_condition": {
+    "rmldnet-lr0.001-fpn0-defog0-track0": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn0-defog0-track1": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn0-defog1-track0": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn0-defog1-track1": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn1-defog0-track0": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn1-defog0-track1": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn1-defog1-track0": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    },
+    "rmldnet-lr0.001-fpn1-defog1-track1": {
+      "n": 1,
+      "mean": 0.0,
+      "sd": null,
+      "ci95": null
+    }
+  }
+}

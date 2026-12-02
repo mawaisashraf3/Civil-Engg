@@ -1,0 +1,9 @@
+{
+  "frames": 4,
+  "accuracy": 0.0,
+  "false_positive_rate": 0.0,
+  "false_negative_rate": 1.0,
+  "runtime_gate_ms": 200.0,
+  "runtime_gated_images": 4,
+  "scorer_reference_revision": "d1f5ef1b6fff78c92c61864abcc07a9714900360"
+}

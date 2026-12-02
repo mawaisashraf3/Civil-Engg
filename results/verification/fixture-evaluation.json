@@ -1,0 +1,73 @@
+{
+  "dataset": "canonical",
+  "split": "test",
+  "model": "rmldnet",
+  "device": "cpu",
+  "frames": 4,
+  "tracking": false,
+  "sequence": false,
+  "defog_bypassed": false,
+  "raster_size": [
+    64,
+    96
+  ],
+  "line_width": 5,
+  "pixel_threshold": 0.45,
+  "pixel_source": "dense_network_probabilities",
+  "lane_iou_threshold": 0.5,
+  "pixels": {
+    "tp": 1449,
+    "fp": 432,
+    "fn": 1542,
+    "precision": 0.7703349282296651,
+    "recall": 0.4844533600802407,
+    "f1": 0.5948275862068966,
+    "tn": 21153,
+    "foreground_iou": 0.4233128834355828,
+    "background_iou": 0.9146452198728758,
+    "miou": 0.6689790516542293,
+    "accuracy": 0.919677734375
+  },
+  "instances": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666
+  },
+  "scenarios": {
+    "synthetic-road": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    }
+  },
+  "temporal": null,
+  "split_fingerprint": "d50200e99a848cff19a288791fd6e257a1bda2b7160557341da858d5f08163a4",
+  "examples": [
+    {
+      "image": "test/000.png",
+      "false_positive": 0,
+      "false_negative": 1
+    },
+    {
+      "image": "test/001.png",
+      "false_positive": 0,
+      "false_negative": 1
+    },
+    {
+      "image": "test/002.png",
+      "false_positive": 0,
+      "false_negative": 1
+    },
+    {
+      "image": "test/003.png",
+      "false_positive": 0,
+      "false_negative": 1
+    }
+  ]
+}
